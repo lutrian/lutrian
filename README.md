@@ -1,16 +1,15 @@
-## Hi there 👋
+Olá, sou um desenvolvedor de software com 6 anos de experiência focado em tecnologias Microsoft, especialmente C#, .NET Core e .NET Framework. Minha paixão é construir aplicações robustas, performáticas e escaláveis que resolvam problemas reais de forma elegante e eficiente.
 
-<!--
-**lutrian/lutrian** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Ao longo da minha carreira, participei de projetos diversos, desde sistemas legados baseados em .NET Framework até arquiteturas modernas orientadas a microserviços com .NET Core, ASP.NET Core Web API e integração com serviços em nuvem (Azure/AWS).
 
-Here are some ideas to get you started:
+💼 Principais Habilidades:
+🧩 C# / .NET Core / .NET Framework
+🌐 APIs RESTful com ASP.NET Core
+🛠️ Entity Framework (Core & tradicional)
+🧰 Git, GitHub, CI/CD com Azure DevOps/GitHub Actions
+☁️ Azure, AWS (básico)
+🗃️ SQL Server, PostgreSQL,
+🏗️ Arquitetura limpa, DDD, SOLID, design patterns
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🚀 Em constante evolução:
+Acredito em aprendizado contínuo e boas práticas de engenharia de software. Estou sempre explorando novas tecnologias, padrões de projeto, práticas ágeis e contribuindo para projetos open source quando possível.
